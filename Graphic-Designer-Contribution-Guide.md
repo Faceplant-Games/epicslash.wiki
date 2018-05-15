@@ -12,7 +12,7 @@ To help you, we labeled some tasks.
 
 When you found an interesting task, click on its name. You'll be redirected to the task's page with its details, as an "issue". Write a comment that you want to take this issue. We'll assign it to you promptly.
 
-### Use your magical skills
+### Use your magic skills
 
 Generally, we like to have [fbx](https://en.wikipedia.org/wiki/FBX) format assets because the developers know how to deal with.
 Pay attention of if the issue mentions 3D animations. If you can't animate your asset, it doesn't matter. Just specify it when you release your beautiful artwork.
