@@ -50,6 +50,13 @@ Do not hesitate to ask for help or opinion by commenting your issue.
 In both case, don't forget to comment your issue to say that you're done and take another task.
 Your card will be moved to the "To be validated" column until a developer use it for real.
 
-# FAQ
+## FAQ
+
+### I'd like to do an Asset that isn't in the To do column.
+
+If your idea is in the backlog, Make a new issue and go for it!
+Otherwise, you'd better ask by making a new issue before doing it.
+
+### My question isn't in this FAQ
 
 Ask your questions on [issues](https://github.com/Faceplant-Games/epicslash/issues). The most relevant questions will appear here.
