@@ -12,4 +12,4 @@ Then, the first step to contribute is to read the README file: https://github.co
 - General Kanban: https://trello.com/b/clnb9JpQ/epicslash-development
 - General issues: https://github.com/Faceplant-Games/epicslash/issues
 - Graphic Designers Kanban: https://github.com/Faceplant-Games/epicslash/projects/1 
-- Graphic Designer Contribution Guide: To do
+- Graphic Designer Contribution Guide: https://github.com/Faceplant-Games/epicslash/wiki/Graphic-Designer-Contribution-Guide
